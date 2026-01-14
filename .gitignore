@@ -1,0 +1,13 @@
+# n8n credentials and local configs
+.n8n/
+node_modules/
+*.env
+
+# Private data logs
+samples/private-logs/
+*.csv
+*.xlsx
+
+# System files
+.DS_Store
+Thumbs.db
